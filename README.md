@@ -79,6 +79,15 @@ amit = {
 
 ---
 
+# 📊 GitHub Stats:
+![](https://github-readme-streak-stats.herokuapp.com/?user=Amit-KC&theme=dark&hide_border=false)<br/>
+![](https://github.com/Amit-KC/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
+![](https://github.com/Amit-KC/github-stats/blob/generated/overview.svg#gh-light-mode-only)
+![](https://github.com/Amit-KC/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
+![](https://github.com/Amit-KC/github-stats/blob/generated/languages.svg#gh-light-mode-only)
+
+---
+
 <p align="center">
   <strong>📫 Email:</strong> amitbroye5@gmail.com<br>
   <strong>📍 Location:</strong> Kathmandu, Nepal<br>
