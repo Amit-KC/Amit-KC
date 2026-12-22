@@ -83,8 +83,11 @@ amit = {
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Amit-KC&theme=dark&hide_border=false)<br/>
 ![](https://github.com/Amit-KC/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
 ![](https://github.com/Amit-KC/github-stats/blob/generated/overview.svg#gh-light-mode-only)
+
+<!-- Languages card: hidden because it counts whole repo file sizes, not my own code
 ![](https://github.com/Amit-KC/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 ![](https://github.com/Amit-KC/github-stats/blob/generated/languages.svg#gh-light-mode-only)
+-->
 
 ---
 
